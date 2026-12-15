@@ -1,7 +1,30 @@
 {
   "signal_date": "2026-12-14",
-  "content_sha256": "eb830ce2fd99ed4e85e6d18aa8a3dd29fc167ae732ab7c65bdb325a0cda2367a",
+  "content_sha256": "24d0331c3ab8d2ca7ec44ab4e50567577861ae6173fa35088c0a600e131b1ca8",
   "files": {
+    "1111.csv": "36a3f5defece6e36c975f032972f2818cb03840f918a4911e0624458a229611a",
+    "空方標的11(融券認輸等一根長紅).csv": "36a3f5defece6e36c975f032972f2818cb03840f918a4911e0624458a229611a",
+    "168.csv": "5b4d9ecc8bdb9f608c6a300bfe441cff50097c9d305d58ddec3ead52969010fe",
+    "空方標的8(長紅籌碼異常).csv": "5b4d9ecc8bdb9f608c6a300bfe441cff50097c9d305d58ddec3ead52969010fe",
+    "1689.csv": "2fcbcb970fcfdefa077fc160edee8d9ba37c0cd12ba5a65b9414547582a2681f",
+    "空方標的88(兩長紅2趴籌碼異常).csv": "2fcbcb970fcfdefa077fc160edee8d9ba37c0cd12ba5a65b9414547582a2681f",
+    "16899新版.csv": "465e5a2f56c5806c2b8ae53a0a90ac4b2c14ae64a5ed290eb629fa0018378886",
+    "16899舊版.csv": "8ee28edc469c97f02212e5897a4346897b3730b6c85d8ee7c2c552839585560d",
+    "88分鐘回放_原88候選.csv": "2fcbcb970fcfdefa077fc160edee8d9ba37c0cd12ba5a65b9414547582a2681f",
+    "88分鐘回放_惡化型候選.csv": "1880e9f74086110a9291c2318820b6255167294de5d45a1bdc09e5997e36f3ee",
+    "全部策略訊號.csv": "4d98f326eee3bce51cc444185780d2034546f361bc481ffab91ceb2bf44424b6",
+    "四根紅K四日漲幅≥15%.csv": "8f160a9cad5de3f519ae8d5a8325f0e379cb3a69d079dc453799cf7e79f29238",
+    "four_red_15.csv": "8f160a9cad5de3f519ae8d5a8325f0e379cb3a69d079dc453799cf7e79f29238",
+    "所有股票資訊_sell.csv": "9907bc8287c058bc5c794bcaa3b2d53d42d01aadd15c1620d40b1c5184f8f47b",
+    "空方標的(4紅大於10趴).csv": "0ccc35d97f49933a083a13446acd0c27b8508ac55c1dd0323b683390fcb451eb",
+    "策略摘要.csv": "098b9f7cc5015dec8253b27b70ac0976d9131bd48626517f78fcaa4085933922",
+    "長上引.csv": "2cee3a55af96fd53842341bce2e6464ff1be7a5db57780737144cb1f5e68cef6",
+    "長上引優化.csv": "36a3f5defece6e36c975f032972f2818cb03840f918a4911e0624458a229611a",
+    "strategy_status.csv": "e842a4fa3c5d1b9e209406a3979865aeb4d7b8a4075685375194100a8cc9d06f"
+  },
+  "schema_version": 2,
+  "publisher_version": "2026.12.15.v1",
+  "source_files": {
     "1111.csv": "636b3ac9bebceb7316844f9eedaf0df872f6c165b2736e4fe00587ce94238e69",
     "168.csv": "01ef75cabd0105aac827cd47e60c9335a60ebebbc331b990189d9640a293c336",
     "1689.csv": "29d8e8e867db0c70cb63fa8d5fd83b277822ea11e5a0f89a4883e1398d94defc",
@@ -16,5 +39,97 @@
     "策略摘要.csv": "23c6b04e5727a0ae717c6f9c9a64d7b6ee292abf4a6f3eae9c42bc2f3d6e65dd",
     "長上引.csv": "c1ac424cd10b358f675ffd1dd3d161e3ed8fe46e7068c1184cc86c7c0bfcfe3d",
     "長上引優化.csv": "636b3ac9bebceb7316844f9eedaf0df872f6c165b2736e4fe00587ce94238e69"
-  }
+  },
+  "source_content_sha256": "eb830ce2fd99ed4e85e6d18aa8a3dd29fc167ae732ab7c65bdb325a0cda2367a",
+  "csv_newlines": "LF",
+  "strategy_results": [
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "168",
+      "signal_count": 9,
+      "status": "signals",
+      "filename": "168.csv",
+      "viewer_filename": "空方標的8(長紅籌碼異常).csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "1111",
+      "signal_count": 0,
+      "status": "no_signal",
+      "filename": "1111.csv",
+      "viewer_filename": "空方標的11(融券認輸等一根長紅).csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "1689",
+      "signal_count": 6,
+      "status": "signals",
+      "filename": "1689.csv",
+      "viewer_filename": "空方標的88(兩長紅2趴籌碼異常).csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "空方標的(4紅大於10趴)",
+      "signal_count": 18,
+      "status": "signals",
+      "filename": "空方標的(4紅大於10趴).csv",
+      "viewer_filename": "空方標的(4紅大於10趴).csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "長上引",
+      "signal_count": 1,
+      "status": "signals",
+      "filename": "長上引.csv",
+      "viewer_filename": "長上引.csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "長上引優化",
+      "signal_count": 0,
+      "status": "no_signal",
+      "filename": "長上引優化.csv",
+      "viewer_filename": "長上引優化.csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "四根紅K四日漲幅≥15%",
+      "signal_count": 10,
+      "status": "signals",
+      "filename": "四根紅K四日漲幅≥15%.csv",
+      "viewer_filename": "four_red_15.csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "16899舊版",
+      "signal_count": 4,
+      "status": "signals",
+      "filename": "16899舊版.csv",
+      "viewer_filename": "16899舊版.csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "16899新版",
+      "signal_count": 3,
+      "status": "signals",
+      "filename": "16899新版.csv",
+      "viewer_filename": "16899新版.csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "88分鐘回放_原88候選",
+      "signal_count": 6,
+      "status": "signals",
+      "filename": "88分鐘回放_原88候選.csv",
+      "viewer_filename": "88分鐘回放_原88候選.csv"
+    },
+    {
+      "signal_date": "2026-12-14",
+      "strategy": "88分鐘回放_惡化型候選",
+      "signal_count": 3,
+      "status": "signals",
+      "filename": "88分鐘回放_惡化型候選.csv",
+      "viewer_filename": "88分鐘回放_惡化型候選.csv"
+    }
+  ]
 }
